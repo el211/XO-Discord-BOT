@@ -1,3 +1,8 @@
 ai.go
 README.md
 awesomeProject5
+.env
+.env.*
+!.env.example
+
+.idea/
